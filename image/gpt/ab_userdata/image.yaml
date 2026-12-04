@@ -106,5 +106,6 @@ mmdebstrap:
     - dosfstools
     - e2fsprogs
     - dracut
+    - systemd-cryptsetup
   customize-hooks:
     - mkdir -p $1/bootfs
