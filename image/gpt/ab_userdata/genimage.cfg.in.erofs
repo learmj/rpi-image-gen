@@ -111,7 +111,7 @@ image system.erofs {
    size = <SYSTEM_SIZE>
    mountpoint = "/"
    exec-pre = "<SLOTP> SYSTEM"
-   exec-post = "vbimg format <VERITY_SYSTEM>"
+   exec-post = "vbimg format append <VERITY_SYSTEM>"
 }
 
 image persistent.ext4 {
